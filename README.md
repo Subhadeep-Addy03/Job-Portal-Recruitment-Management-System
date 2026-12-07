@@ -1,0 +1,1 @@
+A full-stack Job Portal platform designed to connect job seekers with employers through an intuitive and responsive interface. It enables employers to post and manage job opportunities, while job seekers can explore available positions, search and filter jobs, and apply online. The platform provides a streamlined job application and recruitment management experience.
